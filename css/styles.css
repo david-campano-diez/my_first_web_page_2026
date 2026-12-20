@@ -157,3 +157,147 @@ nav a:hover {
 .about-section ul li {
     margin-bottom: 5px;
 }
+/* === MEJORAS DECORATIVAS === */
+
+/* 1. Fondo con degradado suave y animación de entrada al cargar */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content, .about-section {
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* 2. Efecto de tarjeta flotante con sombra y borde superior rojo */
+.about-section {
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid red;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* 3. Línea decorativa bajo los títulos de About */
+/* Fondo y estilo destacado para "About Fundamentals of Computer Engineering" */
+.about-section h1 {
+    background: linear-gradient(135deg, #222 0%, #444 100%);
+    color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Subrayado elegante para "What We Offer", "Our Mission" y "Why Choose Us?" */
+.about-section h2 {
+    text-align: left;
+    border-bottom: 3px solid red;
+    padding-bottom: 6px;
+    margin-top: 28px;
+    margin-bottom: 14px;
+    display: inline-block;
+}
+
+/* 4. Viñetas con color de acento en las listas */
+.about-section ul li::marker {
+    color: red;
+}
+
+/* 5. Efecto de zoom suave en los iconos del menú inferior */
+.menu-icon {
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover .menu-icon {
+    transform: scale(1.2);
+}
+
+/* 6. Sombra suave al contenedor principal y al header */
+header, .menu, .footer-section {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+/* Evitar que el texto se salga de la caja blanca */
+.content {
+    height: auto;
+    min-height: 800px;
+    padding: 20px 0;
+}
+
+.about-section {
+    height: auto;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+/* Meter las viñetas rojas dentro de la caja blanca */
+.about-section ul {
+    list-style-position: inside;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: left;
+}
+/* === TOQUES FINALES DECORATIVOS === */
+
+/* 1. Interlineado más cómodo y texto más limpio en About */
+.about-section p {
+    line-height: 1.6;
+    color: #444;
+}
+
+/* 2. Cada punto de la lista como una mini tarjeta con acento rojo */
+.about-section ul li {
+    background: #f9f9f9;
+    border-left: 3px solid red;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border-radius: 0 6px 6px 0;
+    list-style: none; /* Quitamos el puntito porque ya está la barra roja */
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.about-section ul li:hover {
+    transform: translateX(4px);
+    background: #f1f1f1;
+}
+
+/* 3. Bordes redondeados a la cabecera y al pie para efecto "tarjeta" */
+header {
+    border-radius: 10px 10px 0 0;
+    margin-top: 20px;
+}
+
+.footer-section {
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 20px;
+}
+/* Mini tarjeta con barra roja también para el párrafo de Our Mission */
+.about-section h2 + p {
+    background: #f9f9f9;
+    border-left: 3px solid red;
+    padding: 14px 16px;
+    margin: 0 20px 10px 20px;
+    border-radius: 0 6px 6px 0;
+    text-align: left;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.about-section h2 + p:hover {
+    transform: translateX(4px);
+    background: #f1f1f1;
+}
